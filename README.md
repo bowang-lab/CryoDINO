@@ -19,7 +19,7 @@ Bo Wang<sup>†</sup>
 
 <sup>\*</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding authors
 
-[Project Page](https://cryodino.github.io/) | [Preprint](https://arxiv.org/abs/XXXX.XXXXX) | [HF Weights](https://huggingface.co/XXXX/CryoDINO)
+[Project Page](https://cryodino.github.io/) | [Preprint](https://arxiv.org/abs/2611.35228) | [HF Weights](https://huggingface.co/XXXX/CryoDINO)
 
 This codebase contains the PyTorch code for pretraining CryoDINO, a 3D ViT-Large trained with the [3DINO](https://github.com/AICONSlab/3DINO) self-supervised framework on cryo-ET tomograms, and for transferring it to 3D segmentation and particle detection.
 
@@ -625,10 +625,14 @@ See [LICENSE](LICENSE) for the full terms.
 If you use CryoDINO in your research, please cite:
 
 ```bibtex
-@article{cryodino2025,
-  title   = {CryoDINO: A generalizable 3D foundation model for Cryo-electron tomography},
-  author  = {Attarpour, Ahmadreza and others},
-  year    = {2026}
+@misc{cryodino2026,
+  title         = {CryoDINO: A generalizable 3D foundation model for cryo-electron tomography},
+  author        = {Attarpour, Ahmadreza and Kim, Sumin and Xu, Tony and Chen, Charles and Baron, Daphne and Yu, Ching-Yuan and Seo, Yeonwoo and Li, Baidu and Khalili Samani, Elnaz and Mazhab-Jafari, Mohammad T. and Goubran, Maged and Rubin, Barry B. and Ma, Jun and Wang, Bo},
+  year          = {2026},
+  eprint        = {2611.35228},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.IV},
+  url           = {https://arxiv.org/abs/2611.35228}
 }
 ```
 
